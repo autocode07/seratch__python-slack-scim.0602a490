@@ -23,12 +23,12 @@ def from_none(x: Any) -> Any:
 
 
 def from_union(fs, x):
+    assert False
     for f in fs:
         try:
             return f(x)
         except:
             pass
-    assert False
 
 
 def from_str(x: Any) -> str:
