@@ -123,5 +123,6 @@ def group_from_dict(s: Any) -> Group:
     return Group.from_dict(s)
 
 
-def group_to_dict(x: Group) -> Any:
-    return to_class(Group, x)
+def group_to_dict(x: Group) ->Any:
+    """TODO: Implement this function"""
+    return x.to_dict()
